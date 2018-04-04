@@ -10,6 +10,8 @@ For the Message Types table
 2. Convert to Text (Table Tools > Layout > Convert To Text.  Use the option 'Other' and the pipe '|' as the delimiter.
 3. At the end of this table add </MessageTypes>
 
-1. Before the Table title, add <Request>, <Response>, <IE> as appropriate.
+For Request, Response and IE
+1. Before the Table, add <Request _name_>, <Response _name_> or <IE _name_> as appropriate.
 2. Delete the Condition/Comments Column.
-3. 
+3. Convert to Text (Table Tools > Layout > Convert To Text.  Use the option 'Other' and the pipe '|' as the delimiter.
+4. At the end of this table add </Request>, </Response> or </IE> as appropriate.
