@@ -19,3 +19,4 @@ For Request, Response and IE
 
 Limits
 the use of "list of XXX" in forward relocation response is tricky.
+mm_context in the ies had to also be custom built.  It really does not follow a pattern.
