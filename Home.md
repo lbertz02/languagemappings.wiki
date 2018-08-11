@@ -15,3 +15,7 @@ For Request, Response and IE
 2. Delete the Condition/Comments Column.
 3. Convert to Text (Table Tools > Layout > Convert To Text.  Use the option 'Other' and the pipe '|' as the delimiter.
 4. At the end of this table add </Request>, </Response> or </IE> as appropriate.
+
+
+Limits
+the use of "list of XXX" in forward relocation response is tricky.
